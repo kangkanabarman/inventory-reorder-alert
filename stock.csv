@@ -1,0 +1,13 @@
+item_name,quantity,reorder_threshold
+Widget A,45,50
+Widget B,12,40
+Gadget C,0,25
+Gadget D,100,30
+Bolt Pack,8,30
+Screw Set,22,20
+Washer Box,,15
+Bracket Kit,5,20
+Cable Tie,75,50
+malformed_row_only_name
+Sensor Hub,3,50
+Label Roll,15,15

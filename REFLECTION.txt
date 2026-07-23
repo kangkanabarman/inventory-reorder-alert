@@ -1,0 +1,6 @@
+With more time I would schedule this as a cron/launchd job so the report lands
+before the morning shift, and wire a real SMTP or Slack webhook instead of a
+printed email body. I'd also pull supplier lead times and SKU costs so reorder
+suggestions account for delivery delay and budget. Historical trend tracking —
+days-of-cover and velocity — would replace the flat 2× threshold target with
+demand-aware reorder points and fewer false alarms.

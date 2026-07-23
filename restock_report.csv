@@ -1,0 +1,8 @@
+priority,item_name,quantity,reorder_threshold,reorder_qty
+Critical,Gadget C,0,25,50
+Critical,Sensor Hub,3,50,97
+Low,Bracket Kit,5,20,35
+Low,Bolt Pack,8,30,52
+Low,Widget B,12,40,68
+Low,Label Roll,15,15,15
+Low,Widget A,45,50,55
